@@ -53,6 +53,7 @@ More projects and full case studies: **[zuanda.web.id/works](https://zuanda.web.
 
 ### Own products
 
+- [**Islam Akademi**](https://islamakademi.43.156.226.21.sslip.io/) — an online school for Islamic studies in Bahasa Indonesia: a placement test, classes that unlock by prerequisite, and every lesson reviewed by a Syaikh before it is published. Next.js.
 - [**Thullab**](https://thullab.com) — a learning platform for Islamic studies where a supervising Syaikh approves every lesson before it goes live. Next.js, Prisma, Cloudflare R2.
 - [**Taudhih**](https://taudhih.com) — a reader for Arabic kitab: tap a word for its meaning in context, harakat and i'rab, and a translation in place. Expo + Next.js.
 - [**Bersanding**](https://bersanding.com) — a mobile-first wedding invitation builder with RSVP and pay-to-publish.
